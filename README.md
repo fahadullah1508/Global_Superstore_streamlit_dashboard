@@ -1,4 +1,4 @@
-# Task 5: Interactive Business Dashboard in Streamlit
+# Interactive Business Dashboard in Streamlit
 
 ## Overview
 Develop an interactive Streamlit dashboard for analyzing sales, profit, and segment-wise performance using the Global Superstore dataset.
